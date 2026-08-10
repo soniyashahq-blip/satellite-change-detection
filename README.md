@@ -8,6 +8,12 @@
 ## Dataset
 LEVIR-CD
 
+## Setup
+1. Install requirements
+2. Download/access the dataset
+3. Download model weights from the Google Drive link below
+4. Run the notebook in Google Colab
+
 ## Input
 - Before Image (RGB)
 - After Image (RGB)
