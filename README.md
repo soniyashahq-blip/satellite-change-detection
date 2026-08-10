@@ -24,5 +24,12 @@ LEVIR-CD
 - SatelliteDetection.ipynb
 - README.md
 
+## Additional Files
+
+Due to GitHub size limits, trained model weights (`best.pt`) and other large project files are available in the Google Drive folder below:
+
+Google Drive Folder: https://drive.google.com/drive/folders/1mJTtBnLcaDypFWL17Cgam__vg-0y-DUS?usp=sharing
+
+
 ## Author
 Soniya Shah
